@@ -28,3 +28,7 @@ Now we can download BYI. To do this, you have two options. The first is to downl
 #### Download the latest release
 
 #### Cloning the repository
+
+### 3. Install dependencies
+
+### 4. Launch the server
