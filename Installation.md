@@ -27,8 +27,34 @@ Now we can download BYI. To do this, you have two options. The first is to downl
 
 #### Download the latest release
 
+Go to the release page and download the source code (`.zip` or `.tar.gz`) and decompress the folder.
+
 #### Cloning the repository
+
+To clone the repository, just copy the command:
+
+```sh
+git clone https://github.com/LucasCtrl/BookmarkYourInternet.git
+```
+
+This will allow you to clone the master branch on your computer.
 
 ### 3. Install dependencies
 
+Once the project is downloaded, you can install the necessary dependencies for its proper operation. To do this, go to the project folder and execute the command:
+
+```sh
+yarn
+# or
+yarn install
+```
+
 ### 4. Launch the server
+
+When the dependencies are installed, you can change the express server port by modifying it in the `config.json` file. Then, you can launch the web server with the command:
+
+```sh
+yarn start
+```
+
+When the server is on, go to the `localhost:8080` page, making sure to put the port you defined in the configuration file (the port is the number after the double dots in the url).
